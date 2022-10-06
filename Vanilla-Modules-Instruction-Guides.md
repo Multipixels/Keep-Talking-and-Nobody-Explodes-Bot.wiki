@@ -39,7 +39,7 @@
 * One wire must be cut to defuse the module.
 
 **Input**
-* Simply list the colors of the wires from top to bottom.  
+* List the colors of the wires from top to bottom.  
   * Colors
     * Red
     * Yellow
@@ -69,12 +69,19 @@
 * Wires may have different symbols and different patterns as well.
 
 **Input**
-* List the color and symbol of the wires from left to right, saying "next" after each wire.  
+* List the color and symbol of the wires from left to right, saying "next" after each wire. The pattern does not matter.  
   * Colors
-    * White,
+    * White
+    * Red
+    * Blue
+    * Both (also Purple)
+      * If you say Red when you've already said Blue, or vice-versa, it'll interpret it as both.
+  * Symbols
+    * Star
+    * LED (also Light, Lit, One, or On)
 
 **Output**
-* The bot will repeat back which wire to cut.
+* The bot will repeat back which wires to cut.
 
 **Example**
 
@@ -90,8 +97,17 @@
 * Batteries
 * Labels
 
+**Description**
+* There's a colored button with a phrase or word. When held, there's a colored light.
+* Although the button has two steps, both steps are independent of each other. The step you're solving must be specified in the input.
+
 **Input**
-* List the color and symbol/pattern of the wires from left to right, saying "next" after each wire.  
+* First Step
+  * Say the color of the button, as well as the text on it.
+* Second Step
+  * If the first step results in holding the button, the light will show a color.
+  * Say "light" and the color of the light.
+
 **Output**
 * The bot will repeat back which wire to cut.
 
