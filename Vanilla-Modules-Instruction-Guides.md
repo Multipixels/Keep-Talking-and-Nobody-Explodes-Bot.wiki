@@ -25,7 +25,10 @@
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
-## Simple Wires  
+<details>
+  <summary>Simple Wires</summary>  
+
+## Simple Wires
 
 **Default Keywords**
 * Simple Wires
@@ -48,11 +51,20 @@
     * White
 
 **Output**
-* The bot will say which wire to cut.
+* The bot will respond back with which wire to cut.
 
-**Example**
+**Example**  
+
+<img src="https://user-images.githubusercontent.com/75509898/194429258-426d3696-eb77-43f3-ae6b-867bba8f3189.png" width="150" height="150" />  
+
+**Input**: Wires, black white blue blue.  
+**Output**: Cut the _nth_ wire.
+</details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Complicated Wires</summary>  
 
 ## Complicated Wires  
 
@@ -69,23 +81,32 @@
 * Wires may have different symbols and different patterns as well.
 
 **Input**
-* List the color and symbol of the wires from left to right, saying "next" after each wire. The pattern does not matter.  
+* List the color and symbol of the wires from left to right, saying "next" after each wire.  
   * Colors
     * White
     * Red
     * Blue
-    * Both (also Purple)
-      * If you say Red when you've already said Blue, or vice-versa, it'll interpret it as both.
+    * Both
+      * Saying both "Red" and "Blue" also counts as Both. 
+      * Purple is also accepted.
   * Symbols
+    * _None_
+      * No need to say anything. Not specifying a symbol will default to None.
     * Star
-    * LED (also Light, Lit, One, or On)
+    * LED
+      * Light, Lit, One, and On are also accepted.
 
 **Output**
-* The bot will repeat back which wires to cut.
+* The bot will respond back with which wires to cut.
 
 **Example**
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Button</summary>  
 
 ## Button  
 
@@ -109,33 +130,69 @@
   * Say "light" and the color of the light.
 
 **Output**
-* The bot will repeat back which wire to cut.
+* First Step
+  * The bot will respond back with whether to press the button or to hold the button. 
+    * If it's hold, proceed to the Second Step of input.
+* Second Step
+  * The bot will respond back with the number that must appear on the countdown timer before you can let go of the button.
 
 **Example**
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Keypad</summary>  
 
 ## Keypad  
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Maze</summary>  
 
 ## Maze   
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Morse Code</summary>  
 
 ## Morse Code  
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Password</summary>  
 
 ## Password  
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
+
+<details>
+  <summary>Simon Says</summary>  
 
 ## Simon Says  
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
+<details>
+  <summary>Who's On First?</summary>  
+
 ## Who's On First?
+
+</details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
@@ -150,6 +207,9 @@
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
+<details>
+  <summary>Sequence Wires</summary>  
+
 ## Sequence Wires  
 
 **Default Keywords**: Sequence Wires, Wire Sequence, Sequence  
@@ -157,12 +217,19 @@
 
 **Input**:  
 
-**Output**: The bot will repeat back the colors of each wire, then which wires to cut.
+**Output**: The bot will respond back the colors of each wire, then which wires to cut.
 
 **Example**
 
+</details>
+
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
+<details>
+  <summary>Memory</summary>  
+
 ## Memory 
+
+</details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
