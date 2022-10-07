@@ -55,10 +55,11 @@
 
 **Example**  
 
-<img src="https://user-images.githubusercontent.com/75509898/194429258-426d3696-eb77-43f3-ae6b-867bba8f3189.png" width="150" height="150" />  
+<img src="https://user-images.githubusercontent.com/75509898/194429258-426d3696-eb77-43f3-ae6b-867bba8f3189.png" width="250" height="250" />  
 
 **Input**: Wires, black white blue blue.  
 **Output**: Cut the _nth_ wire.
+
 </details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
@@ -99,7 +100,11 @@
 **Output**
 * The bot will respond back with which wires to cut.
 
-**Example**
+**Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194441225-2150596e-6459-4e09-9e9b-17c3b92b2ad0.png" width="250" height="250" />  
+
+**Input**: Complicated Wires, red star, next, white star light, next, white, next, red blue light, next, red blue light star.  
+**Output**: [Cut / Don't cut] * number of wires.
 
 </details>
 
@@ -136,7 +141,21 @@
 * Second Step
   * The bot will respond back with the number that must appear on the countdown timer before you can let go of the button.
 
-**Example**
+**Example**  
+
+**Step 1**  
+<img src="https://user-images.githubusercontent.com/75509898/194441672-e05c72e2-b951-47f3-8638-fb1e2f70a94f.png" width="250" height="250" />  
+
+**Input**: Button white abort.  
+**Output**: [Press/Hold] the button.
+
+-----
+
+**Step 2**  
+<img src="https://user-images.githubusercontent.com/75509898/194441684-661e7b4e-4671-4b16-be4a-c9ef92871ce4.png" width="250" height="250" />  
+
+**Input**: Button light yellow.  
+**Output**: Hold until there's a [number] on the timer.
 
 </details>
 
