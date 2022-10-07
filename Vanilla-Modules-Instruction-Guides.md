@@ -96,15 +96,16 @@
     * Star
     * LED
       * Light, Lit, One, and On are also accepted.
+  * Next
 
 **Output**
-* The bot will respond back with which wires to cut.
+* The bot will respond back with the frequency to input.
 
 **Example**  
 <img src="https://user-images.githubusercontent.com/75509898/194441225-2150596e-6459-4e09-9e9b-17c3b92b2ad0.png" width="250" height="250" />  
 
-**Input**: Complicated Wires, red star, next, white star light, next, white, next, red blue light, next, red blue light star.  
-**Output**: [Cut / Don't cut] * number of wires.
+**Input**:  
+**Output**: 
 
 </details>
 
@@ -175,6 +176,34 @@
 
 ## Maze   
 
+**Default Keywords**
+* Maze
+
+**Prerequisites**
+* None
+
+**Description**
+* A 6x6 grid is shown. It has two green circles, one white light, and a red triangle.
+* There are invisible walls that only the bot can see. The bot will tell you the directions to take to solve the maze.
+  * The green circles are used as a reference for which maze you're on.
+  * The red triangle is your target.
+  * The white light is your current position.
+
+**Input**
+* The bot uses the matrix coordinate system. More options will be made to change this in the future.
+  * Top left is (1, 1). Top right is (1, 6). Bottom left is (6, 1). Bottom right is (6, 6).
+* Input the coordinates of the two references, then the target, and then finally the player.
+
+**Output**
+* The bot will respond back with the directions.
+
+**Example**  
+
+<img src="" width="250" height="250" />  
+
+**Input**:  
+**Output**:  
+
 </details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
@@ -183,6 +212,38 @@
   <summary>Morse Code</summary>  
 
 ## Morse Code  
+
+**Default Keywords**
+* Morse
+* Binary
+
+**Prerequisites**
+* None
+
+**Description**
+* A flashing light is shown, alongside a radio with a frequency.
+* The flashing light represents Morse code. A short flash is a dot, a long flash is a dash, a long pause is a gap between letters, and a super long pause is a reset.
+* This module may be more difficult to input for some, so it's **recommended** to use a paper and pen to record down the pattern before inputting it.
+* Deciphered words will map to frequencies to put into the module.
+
+**Input**
+* Although all words consist of five letters, only the first three will be required to solve the module.
+* After the reset, you'll want to input the short and long flashes, saying "Next" after each letter.
+  * Short
+    * Dot and Zero will also be accepted.
+  * Long
+    * Dash and One will also be accepted.
+  * Next
+
+**Output**
+* The bot will respond back with the directions.
+
+**Example**  
+
+<img src="" width="250" height="250" />  
+
+**Input**:  
+**Output**:  
 
 </details>
 
