@@ -228,7 +228,7 @@
 
 **Input**
 * Although all words consist of five letters, only the first three will be required to solve the module.
-* After the reset, you'll want to input the short and long flashes, saying "Next" after each letter.
+* After the reset, input the short and long flashes, saying "Next" after each letter.
   * Short
     * Dot and Zero will also be accepted.
   * Long
@@ -236,7 +236,7 @@
   * Next
 
 **Output**
-* The bot will respond back with the directions.
+* The bot will respond back with the frequency input.
 
 **Example**  
 
@@ -252,7 +252,32 @@
 <details>
   <summary>Password</summary>  
 
-## Password  
+## Password 
+
+**Default Keywords**
+* Password
+
+**Prerequisites**
+* None
+
+**Description**
+* Five letters are shown. Each letter has six different options.
+* There will be a five letter word password to input.
+  * There is only one unique password possible.
+
+**Input**
+* Input all letter possibilities in each slot.
+* Say "_Next_" after each slot.
+
+**Output**
+* The bot will respond back with the different password possibilities.
+
+**Example**  
+
+<img src="" width="250" height="250" />  
+
+**Input**:  
+**Output**:  
 
 </details>
 
@@ -263,6 +288,35 @@
 
 ## Simon Says  
 
+**Default Keywords**
+* Simon
+
+**Prerequisites**
+* Strikes
+* Serial Number
+
+**Description**
+* Four colored lights are shown, one of which is blinking.
+* The module is a game of Simon Says, except the flashing color represents another color.
+
+**Input**
+* Input the flashing color. You can say multiple colors at once.
+  * Colors
+    * Red
+    * Yellow
+    * Blue
+    * Green
+
+**Output**
+* The bot will respond back with the color to press.
+
+**Example**  
+
+<img src="" width="250" height="250" />  
+
+**Input**:  
+**Output**: 
+
 </details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
@@ -271,6 +325,111 @@
   <summary>Who's On First?</summary>  
 
 ## Who's On First?
+
+**Default Keywords**
+* Who's on First
+
+**Prerequisites**
+* None
+
+**Description**
+* A word display at the top. Six buttons with different words at the bottom.
+* Although Who's on First has two steps, both steps are independent of each other. The step you're solving must be specified in the input.
+
+**Input**
+* First Step
+  * Say the word on the top display.  
+  * <details>
+      <summary>First Step Key Words</summary>
+
+    | Word Display | Input Description(s) |
+    | --- | --- |
+    | " " | "literally nothing", "empty" |
+    | "blank" | "blank word", "b l a n k" |
+    | "c" | "c letter" |
+    | "cee" | "c word with c", "c e e" |
+    | "display" | "display" |
+    | "first" | "first" |
+    | "hold on" | "hold on" |
+    | "lead" | "follow the lead", "l e a d", "pencil" |
+    | "led" | "l e d", "light", "tv" |
+    | "leed" | "leed", "l e d with two e", "lead with two e" |
+    | "no" | "no" |
+    | "nothing" | "nothing word" |
+    | "okay" | "okay" |
+    | "read" | "read book" |
+    | "red" | "red color" |
+    | "reed" | "reed mouth", "read instrument", "reed rod" |
+    | "says" | "says" |
+    | "see" | "see word" |
+    | "their" | "their possessive" |
+    | "there" | "there place" |
+    | "they are" | "they are separate" |
+    | "they're" | "they're conjunction" |
+    | "ur" | "u r letter" |
+    | "yes" | "their possessive" |
+    | "you are" | "you are separate" |
+    | "you're" | "you're conjugate" |
+    | "your" | "your possessive" |
+    | "you" | "you word, you" |
+
+    </details>
+
+* Second Step
+  * Say the word on the button in the position given by the first step.
+  * Say "Second" to let the bot know to be on the second step.
+  * <details>
+      <summary>Second Step Key Words</summary>
+
+    | Button Word Display | Input Description(s) |
+    | --- | --- |
+    | "blank" | "blank word", "b l a n k, blank" |
+    | "done" | "done" |
+    | "first" | "first" |
+    | "hold" | "hold" |
+    | "left" | "left" |
+    | "like" | "like" |
+    | "middle" | "middle" |
+    | "next" | "next" |
+    | "no" | "no" |
+    | "nothing" | "nothing word" |
+    | "okay" | "okay" |
+    | "press" | "press" |
+    | "ready" | "ready" |
+    | "reed" | "reed mouth", "read instrument", "reed rod" |
+    | "sure" | "sure" |
+    | "u" | "you letter" |
+    | "uh huh" | "two three" |
+    | "uh uh" | "two two" |
+    | "uhhh" | "four" |
+    | "ur" | "u r letter" |
+    | "wait" | "wait" |
+    | "what" | "what" |
+    | "what?" | "what question" |
+    | "yes" | "yes" |
+    | "you are" | "you are separate" |
+    | "you're" | "you're conjugate" |
+    | "your" | "your possessive" |
+    | "you" | "you word, you" |
+    </details>
+
+
+
+
+
+
+**Output**
+* First Step
+  * The bot will respond back with the button position for the second step.
+* Second Step
+  * The bot will respond back with a list of buttons to press. Only press the first one that appears on the module.
+
+**Example**  
+
+<img src="" width="250" height="250" />  
+
+**Input**:  
+**Output**: 
 
 </details>
 
