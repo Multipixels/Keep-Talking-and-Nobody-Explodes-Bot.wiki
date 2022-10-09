@@ -190,19 +190,19 @@
   * The white light is your current position.
 
 **Input**
-* The bot uses the matrix coordinate system. More options will be made to change this in the future.
-  * Top left is (1, 1). Top right is (1, 6). Bottom left is (6, 1). Bottom right is (6, 6).
+* The bot uses a coordinate system for positions. More options will be made to change this in the future.
+  * Top left is (1, 1). Top right is (6, 1). Bottom left is (1, 6). Bottom right is (6, 6).
 * Input the coordinates of the two references, then the target, and then finally the player.
+  * The second circle is unnecessary. Mentioning only one of the two circles and then proceeding works as well.
 
 **Output**
 * The bot will respond back with the directions.
 
 **Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194772166-05ba0d46-4dc9-483d-95d4-0faf52a9cc8c.png" width="250" height="250" />  
 
-<img src="" width="250" height="250" />  
-
-**Input**:  
-**Output**:  
+**Input**: Maze (4, 1) (3, 4) (5, 4) (6, 1)  
+**Output**: Down, Down, Down, Left
 
 </details>
 
@@ -267,17 +267,17 @@
 
 **Input**
 * Input all letter possibilities in each slot.
+  * There is no need to do all five slots. Typically, the first three to four narrows it down well enough.
 * Say "_Next_" after each slot.
 
 **Output**
 * The bot will respond back with the different password possibilities.
 
 **Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194773050-eb13e65e-2ab9-4273-9783-68b8c5f90b89.png" width="250" height="250" />  
 
-<img src="" width="250" height="250" />  
-
-**Input**:  
-**Output**:  
+**Input**: Password (W, E, M, I, N, O) Next (S, H, Q, A, V, Y) Next (J, P, E, H, Q, D)  
+**Output**: Try: Every, Their, There, These, Where
 
 </details>
 
@@ -311,11 +311,17 @@
 * The bot will respond back with the color to press.
 
 **Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194773266-258615be-e6ac-4278-a94c-dd09c651dba1.png" width="250" height="250" />  
+  * The yellow light is flashing.
 
-<img src="" width="250" height="250" />  
+**Input**: Simon Says yellow.  
+**Output**: Input [color].  
+_Depends on prerequisite widgets._
 
-**Input**:  
-**Output**: 
+**Input**: Simon Says yellow blue red.  
+**Output**: Input [color] [color] [color].  
+_Depends on prerequisite widgets._
+
 
 </details>
 
