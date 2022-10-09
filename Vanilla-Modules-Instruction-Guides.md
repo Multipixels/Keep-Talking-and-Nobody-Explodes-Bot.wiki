@@ -3,8 +3,8 @@
 * Most modules work in the same way.
   * You say the keyword of the module (usually just the name of the module).
   * The bot will listen for certain terms (based on the module) to take as the parameters of the module.
-  * The bot will repeat the parameters it heard so that you can verify it's right. Right after, it will say the correct action to take.
-  * The boy will let you know if there was any error. In that case, simply repeat the same command.
+  * The bot will repeat the parameters it heard so that you can verify whether they're right. Right after, it will say the correct action to take.
+  * The bot will let you know if there was any error. In that case, simply repeat the same command.
 
 * There are two types of modules currently supported. More info about specific types are below.
   * [Single Step Modules](https://github.com/Multipixels/Keep-Talking-and-Nobody-Explodes-Bot/wiki/Vanilla-Modules-Instruction-Guides#single-step-modules)
@@ -72,6 +72,7 @@ _Depends on prerequisite widgets._
 
 **Default Keywords**
 * Complicated Wires
+* Complex Wires
 
 **Prerequisites**
 * Serial Number
@@ -294,6 +295,7 @@ _Morse code is flashing \_... .\_. .. \_.\_. \_.\__
 ## Simon Says  
 
 **Default Keywords**
+* Simon Says
 * Simon
 
 **Prerequisites**
@@ -365,25 +367,25 @@ _Depends on prerequisite widgets._
     | "hold on" | "hold on" |
     | "lead" | "follow the lead", "l e a d", "pencil" |
     | "led" | "l e d", "light", "tv" |
-    | "leed" | "leed", "l e d with two e", "lead with two e" |
+    | "leed" | "l e e d", "leed", "l e d with two e", "lead with two e" |
     | "no" | "no" |
-    | "nothing" | "nothing word" |
+    | "nothing" | "nothing", "nothing word" |
     | "okay" | "okay" |
     | "read" | "read book" |
     | "red" | "red color" |
     | "reed" | "reed mouth", "read instrument", "reed rod" |
     | "says" | "says" |
-    | "see" | "see word" |
+    | "see" | "s e e", "see word" |
     | "their" | "their possessive" |
     | "there" | "there place" |
     | "they are" | "they are separate" |
     | "they're" | "they're conjunction" |
     | "ur" | "u r letter" |
-    | "yes" | "their possessive" |
+    | "yes" | "yes" |
     | "you are" | "you are separate" |
-    | "you're" | "you're conjugate" |
+    | "you're" | "you're conjunction" |
     | "your" | "your possessive" |
-    | "you" | "you word, you" |
+    | "you" | "you word", "you" |
 
     </details>
 
@@ -420,7 +422,7 @@ _Depends on prerequisite widgets._
     | "what?" | "what question" |
     | "yes" | "yes" |
     | "you are" | "you are separate" |
-    | "you're" | "you're conjugate" |
+    | "you're" | "you're conjunction" |
     | "your" | "your possessive" |
     | "you" | "you word, you" |
     </details>
