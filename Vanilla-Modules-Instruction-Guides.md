@@ -58,7 +58,8 @@
 <img src="https://user-images.githubusercontent.com/75509898/194429258-426d3696-eb77-43f3-ae6b-867bba8f3189.png" width="250" height="250" />  
 
 **Input**: Wires, black white blue blue.  
-**Output**: Cut the _nth_ wire.
+**Output**: Cut the _nth_ wire.  
+_Depends on prerequisite widgets._
 
 </details>
 
@@ -104,8 +105,9 @@
 **Example**  
 <img src="https://user-images.githubusercontent.com/75509898/194441225-2150596e-6459-4e09-9e9b-17c3b92b2ad0.png" width="250" height="250" />  
 
-**Input**:  
-**Output**: 
+**Input**: Red star, next, white star LED, next, white, next, red blue LED, next, red blue LED star  
+**Output**: [Cut/Don't cut] * 6  
+_Depends on prerequisite widgets._
 
 </details>
 
@@ -148,7 +150,8 @@
 <img src="https://user-images.githubusercontent.com/75509898/194441672-e05c72e2-b951-47f3-8638-fb1e2f70a94f.png" width="250" height="250" />  
 
 **Input**: Button white abort.  
-**Output**: [Press/Hold] the button.
+**Output**: [Press/Hold] the button.  
+_Depends on prerequisite widgets._
 
 -----
 
@@ -156,7 +159,8 @@
 <img src="https://user-images.githubusercontent.com/75509898/194441684-661e7b4e-4671-4b16-be4a-c9ef92871ce4.png" width="250" height="250" />  
 
 **Input**: Button light yellow.  
-**Output**: Hold until there's a [number] on the timer.
+**Output**: Hold until there's a [number] on the timer.  
+_Depends on prerequisite widgets._
 
 </details>
 
@@ -201,7 +205,8 @@
 **Example**  
 <img src="https://user-images.githubusercontent.com/75509898/194772166-05ba0d46-4dc9-483d-95d4-0faf52a9cc8c.png" width="250" height="250" />  
 
-**Input**: Maze (4, 1) (3, 4) (5, 4) (6, 1)  
+**Input**: Maze (4, 1) _(3, 4)*_ (5, 4) (6, 1)  
+_Second coordinates not necessary, but can be included_    
 **Output**: Down, Down, Down, Left
 
 </details>
@@ -239,11 +244,11 @@
 * The bot will respond back with the frequency input.
 
 **Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194783098-c8133235-e879-4311-b504-0c5344de763b.png" width="250" height="250" />  
+_Morse code is flashing \_... .\_. .. \_.\_. \_.\__
 
-<img src="" width="250" height="250" />  
-
-**Input**:  
-**Output**:  
+**Input**: Morse code, long short short short, next, short long short, next, short short  
+**Output**: 3.575  
 
 </details>
 
@@ -341,6 +346,7 @@ _Depends on prerequisite widgets._
 **Description**
 * A word display at the top. Six buttons with different words at the bottom.
 * Although Who's on First has two steps, both steps are independent of each other. The step you're solving must be specified in the input.
+* There are three rounds of this module.
 
 **Input**
 * First Step
@@ -419,11 +425,6 @@ _Depends on prerequisite widgets._
     | "you" | "you word, you" |
     </details>
 
-
-
-
-
-
 **Output**
 * First Step
   * The bot will respond back with the button position for the second step.
@@ -431,11 +432,20 @@ _Depends on prerequisite widgets._
   * The bot will respond back with a list of buttons to press. Only press the first one that appears on the module.
 
 **Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194783236-a7e880e6-b036-4673-82fa-24995c1cc222.png" width="250" height="250" />  
 
-<img src="" width="250" height="250" />  
+**Step 1**  
 
-**Input**:  
-**Output**: 
+**Input**: Who's On First, Yes  
+**Output**: Middle left.
+
+-----
+
+**Step 2** 
+
+**Input**: Who's On First, second, nothing word  
+**Output**: Uhhh, right, okay, middle, yes, blank, no, press, left, what, wait, first, nothing  
+_Press the first one that appears on the module. In this case, it'd be Uhhh_
 
 </details>
 
@@ -457,14 +467,32 @@ _Depends on prerequisite widgets._
 
 ## Sequence Wires  
 
-**Default Keywords**: Sequence Wires, Wire Sequence, Sequence  
-**Prerequisites**: None.
+**Default Keywords**
+* Wire Sequence
+* Sequence Wires
+* Sequence
 
-**Input**:  
+**Prerequisites**
+* Nothing
 
-**Output**: The bot will respond back the colors of each wire, then which wires to cut.
+**Description**
+* Up to three colored wires are shown connecting a number to a letter.
+* There's four stages to this module, which are all reliant on previous stages.
+* Say Sequence Reset to reset the module.
 
-**Example**
+**Input**
+* Say the color of each wire, in order of the numbers on the left, as well as the letter on the right side.
+* Say next at the start of your input to let the bot know to proceed to the next stage.
+
+**Output**
+* The bot will respond back with which wires to cut.
+
+**Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194783938-087610f6-77f8-4938-a305-d7ff898efac3.png" width="250" height="250" />  
+
+**Input**: Sequence, Black A, Red B.  
+**Output**: Cut, Don't Cut.  
+_Depends on prerequisite stages._
 
 </details>
 
@@ -474,6 +502,31 @@ _Depends on prerequisite widgets._
   <summary>Memory</summary>  
 
 ## Memory 
+
+**Default Keywords**
+* Memory 
+
+**Prerequisites**
+* Nothing
+
+**Description**
+* A number display and four buttons with numbers are shown.
+* There's five stages to this module, which are all reliant on previous stages.
+* Say Memory Reset to reset the module.
+
+**Input**
+* There are five numbers to input. Display number, then from left to right, all of the button numbers.
+* Say next at the start of your input to let the bot know to proceed to the next stage.
+
+**Output**
+* The bot will respond back with which button to press.
+
+**Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194783785-0c39c450-e920-4d17-ad97-033f978d6e16.png" width="250" height="250" />  
+
+**Input**: Memory, four two four three one.  
+**Output**: Press [button label].  
+_Depends on prerequisite stages._
 
 </details>
 
