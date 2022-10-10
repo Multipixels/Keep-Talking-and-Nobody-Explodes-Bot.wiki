@@ -172,6 +172,37 @@ _Depends on prerequisite widgets._
 
 ## Keypad  
 
+**Default Keywords**
+* Keypad
+
+**Prerequisites**
+* None
+
+**Description**
+* Four symbols are shown. They must be clicked on in a certain order.
+
+**Input**
+* List the symbols that appear on the keypad. Each symbol has keywords. In the future, you'll be able to add custom keywords to each symbol.
+  * | Symbol | Input Description(s) | Symbol | Input Description(s) | Symbol | Input Description(s) | Symbol | Input Description(s) |
+    | --- | --- | --- | --- | --- | --- | --- | --- |
+    | <img src="https://user-images.githubusercontent.com/75509898/194925696-901c2fac-7378-471c-bacb-721b74d068c3.png" width="50" height="50" />   | "copyright" | <img src="https://user-images.githubusercontent.com/75509898/194925744-bb29f379-a428-40da-9b1d-c5b92eed92f0.png" width="50" height="50" />   | "black star", "filled star" | <img src="https://user-images.githubusercontent.com/75509898/194925790-5d27acc2-0a05-421e-9158-72ea4a4d2b52.png" width="50" height="50" />   | "white star", "hollow star" | <img src="https://user-images.githubusercontent.com/75509898/194925831-695f787b-a638-4bba-ac1d-949c75f47d5f.png" width="50" height="50" /> | "smiley", "smile" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194926447-b6403bef-d21c-4142-91a2-521901f7e48f.png" width="50" height="50" />   | "two k", "double k", "mirror k" | <img src="https://user-images.githubusercontent.com/75509898/194926479-15f39858-f28e-47ae-a004-ca85ee3312b9.png" width="50" height="50" />   | "omega" | <img src="https://user-images.githubusercontent.com/75509898/194926537-057b65e0-a310-4d70-93c3-4a7a442b875b.png" width="50" height="50" />   | "spider", "squid knife" | <img src="https://user-images.githubusercontent.com/75509898/194926571-e9590106-a16e-416d-b839-cbe5c050536a.png" width="50" height="50" />   | "pumpkin", "eye mustache", "eye with mustache" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194926801-46809608-43f9-4cde-80ef-cd8356e11397.png" width="50" height="50" />   | "cursive h", "hook n" | <img src="https://user-images.githubusercontent.com/75509898/194928458-a733c26f-772a-45aa-81ca-9624baf4698a.png" width="50" height="50" />   | "teepee" | <img src="https://user-images.githubusercontent.com/75509898/194926852-7b39cf64-5e30-4702-bdbd-89d6e6821d9a.png" width="50" height="50" />   | "six" | <img src="https://user-images.githubusercontent.com/75509898/194926874-db0faaed-5439-4540-809c-ad196659c199.png" width="50" height="50" />   | "squiggly n" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194926911-fc412467-ffd2-43ba-b01b-af0de8dddb61.png" width="50" height="50" />   | "at", "a t" | <img src="https://user-images.githubusercontent.com/75509898/194927723-5b95fd2a-df91-498f-ad19-adbbd51bcf15.png" width="50" height="50" />   | "a e" | <img src="https://user-images.githubusercontent.com/75509898/194927916-ac1d5de4-4082-43ef-81a1-3721478169f0.png" width="50" height="50" />   | "melted three" | <img src="https://user-images.githubusercontent.com/75509898/194927954-063e73ad-b7da-4bce-af8c-a642b8b5a628.png" width="50" height="50" />   | "euro" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194928845-cfff255a-2593-4070-903b-fb4c86b7fc1a.png" width="50" height="50" />   | "circle" | <img src="https://user-images.githubusercontent.com/75509898/194928037-57a3d6a3-41cd-4497-be73-45888fb43adc.png" width="50" height="50" />   | "n with hat", "backwards n" | <img src="https://user-images.githubusercontent.com/75509898/194928907-f11aa32e-8706-4ff7-88d4-95c85a5d355b.png" width="50" height="50" />   | "dragon", "three with tail", "alien three" | <img src="https://user-images.githubusercontent.com/75509898/194928949-c2c49f66-0769-47fb-95aa-641397ff46af.png" width="50" height="50" />   | "question mark" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194929014-4ff66a51-2f4f-4bf9-854c-4a89b0eb811e.png" width="50" height="50" />   | "paragraph" | <img src="https://user-images.githubusercontent.com/75509898/194929047-241c7b5e-7a6b-44f0-9ff9-69eb6fd57f8f.png" width="50" height="50" />   | "right c", "forward c", "regular c" | <img src="https://user-images.githubusercontent.com/75509898/194929089-5d5d4e88-6c67-466d-a650-0dfac7d84e78.png" width="50" height="50" />   | "backward c", "left c" | <img src="https://user-images.githubusercontent.com/75509898/194929127-95a8e24b-b405-41c8-9530-76f3d9297197.png" width="50" height="50" />   | "pitchfork", "trident" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194929188-7b182856-7290-4c2e-a085-515ab1118082.png" width="50" height="50" />   | "tripod" | <img src="https://user-images.githubusercontent.com/75509898/194929225-a2da4cca-f6d0-4a21-aab3-62dd3d427caf.png" width="50" height="50" />   | "cursive", "loop" | <img src="https://user-images.githubusercontent.com/75509898/194929324-80f6f9cf-5aae-42ce-bb6d-cc724fdfd562.png" width="50" height="50" />   | "puzzle", "tracks" | <img src="https://user-images.githubusercontent.com/75509898/194929354-d38c8004-729b-4e9d-a1a2-d6fac1a1cb02.png" width="50" height="50" />   | "balloon", "o with tail" |
+    | <img src="https://user-images.githubusercontent.com/75509898/194929392-3992c96b-d40b-40c5-8297-bd2825ac2e44.png" width="50" height="50" />   | "weird nose" | <img src="https://user-images.githubusercontent.com/75509898/194929434-497ce6e9-1521-417f-aeaf-5c6dffcf9caa.png" width="50" height="50" />   | "weird a", "upside downey" | <img src="https://user-images.githubusercontent.com/75509898/194929473-fc557a8f-44ff-426d-bdef-af8a347c0a8f.png" width="50" height="50" />   | "t b", "b t", "b inside t", "t inside b" |
+
+**Output**
+* The bot will respond back with the order to press the buttons in.
+
+**Example**  
+<img src="https://user-images.githubusercontent.com/75509898/194931595-80e9e50b-0586-46d4-b402-5e622f005d0a.png" width="250" height="250" />  
+
+**Input**: Keypad smiley, mirror k, question mark, six.  
+**Output**: The order is: six, mirror k, question mark, smiley.
+
 </details>
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
