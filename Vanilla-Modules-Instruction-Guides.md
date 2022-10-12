@@ -13,7 +13,7 @@
 * Most modules have prerequisite widgets, such as the number of current strikes and labels.
   * Some modules will warn you if you don't specify the widget, some will not.
   * It's suggested to initialize all widget information when you start the bomb.
-  * More information about widgets is found [here].
+  * More information about widgets is found [here](https://github.com/Multipixels/Keep-Talking-and-Nobody-Explodes-Bot/wiki/Vanilla-Widgets-Instruction-Guides).
 
 <!----------------------------------------------------------------------------------------------------------------------------------->
 
